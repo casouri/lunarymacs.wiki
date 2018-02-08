@@ -1,45 +1,43 @@
-
-# Table of Contents
-
-1.  [Packages](#orgd9a90e5)
-    1.  [About you private stars](#orga35f581)
-    2.  [Inside a star](#org3d6333a)
-        1.  [package.el](#org31f0a19)
-        2.  [config.el](#orge15f562)
-        3.  [autoload.el or autoload/xxx.el](#orgf8269fe)
-    3.  [After you made any change](#org5cbd5a2)
-2.  [If anything broke](#orgd0a692a)
+<div id="table-of-contents">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents">
+<ul>
+<li><a href="#sec-1">1. Packages</a>
+<ul>
+<li><a href="#sec-1-1">1.1. About you private stars</a></li>
+<li><a href="#sec-1-2">1.2. Inside a star</a>
+<ul>
+<li><a href="#sec-1-2-1">1.2.1. package.el</a></li>
+<li><a href="#sec-1-2-2">1.2.2. config.el</a></li>
+<li><a href="#sec-1-2-3">1.2.3. autoload.el or autoload/xxx.el</a></li>
+</ul>
+</li>
+<li><a href="#sec-1-3">1.3. After you made any change</a></li>
+</ul>
+</li>
+<li><a href="#sec-2">2. If anything broke</a></li>
+</ul>
+</div>
+</div>
 
 The overall structure is very similar to doom-emacs, 
 since I basically modeled after hlisnner.
 
-
-<a id="orgd9a90e5"></a>
-
-# Packages
+# Packages<a id="sec-1" name="sec-1"></a>
 
 Directory star is bassically modules in doom-emacs and layers in spacemacs.
 It contains your configurations.
 Each sub-dir in star is grouping dirs. 
 Under them are the indivisual stars.
 
-
-<a id="orga35f581"></a>
-
-## About you private stars
+## About you private stars<a id="sec-1-1" name="sec-1-1"></a>
 
 You can just put them under star dir.
 Git ignores any star that are not marked "!" in `.gitignore`
 
+## Inside a star<a id="sec-1-2" name="sec-1-2"></a>
 
-<a id="org3d6333a"></a>
-
-## Inside a star
-
-
-<a id="org31f0a19"></a>
-
-### package.el
+### package.el<a id="sec-1-2-1" name="sec-1-2-1"></a>
 
 Similar to doom-emacs, you just use `package|` macro to declare packages
 so they will be installed.
@@ -50,10 +48,7 @@ Example:
               evil-surround
               evil-matchit)
 
-
-<a id="orge15f562"></a>
-
-### config.el
+### config.el<a id="sec-1-2-2" name="sec-1-2-2"></a>
 
 Here you define variables, and declare `use-package`, `post-config` and `pre-init`.
 
@@ -72,17 +67,11 @@ Example:
     (pre-init| some-package
      (message "some package initing"))
 
-
-<a id="orgf8269fe"></a>
-
-### autoload.el or autoload/xxx.el
+### autoload.el or autoload/xxx.el<a id="sec-1-2-3" name="sec-1-2-3"></a>
 
 Here you define you autoload functions.
 
-
-<a id="org5cbd5a2"></a>
-
-## After you made any change
+## After you made any change<a id="sec-1-3" name="sec-1-3"></a>
 
     # to install package and reload autoload
     make 
@@ -93,10 +82,6 @@ Here you define you autoload functions.
     make autoremove
     make autoload
 
+# If anything broke<a id="sec-2" name="sec-2"></a>
 
-<a id="orgd0a692a"></a>
-
-# If anything broke
-
-Report a issue, duh. 
-
+Report a issue, duh.
