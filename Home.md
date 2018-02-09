@@ -7,3 +7,5 @@ Welcome to the lunarymacs wiki!
 * [Customization](https://github.com/casouri/lunarymacs/wiki/customization)
 
 * [Other helper functions and macros](https://github.com/casouri/lunarymacs/wiki/helper-function-and-macro)
+
+* [Core explained](https://github.com/casouri/lunarymacs/wiki/core)
