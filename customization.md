@@ -1,3 +1,8 @@
+
+# Table of Contents
+
+
+
 You can set some customizations using `customize` macro.
 
 For example in `init.example.el`:
@@ -11,7 +16,15 @@ For example in `init.example.el`:
 I set cursor color for normal state to white, 
 and yellow for insert state. There is also `doom-blue` that you can use.
 
-These colors are all defined in `basci-ui` star
+These colors are all in `moon-color-book`.
+There are: 
+
+    (doom-blue spacemacs-yellow 
+    lunary-white spacemacs-gray 
+    spacemacs-green spacemacs-light-purple 
+    spacemacs-dark-purple powerline-blue 
+    poweline-green poweline-yellow mac-red 
+    mac-green mac-yellow)
 
 **When does customize evaluate?**
 
@@ -22,3 +35,4 @@ and all `use-package` are evaluated (in `moon-grand-use-package-call`).
 But I don't see any use of it outside `init.el`, if you want to set seom variables,
 set them in `config.el`. If you want some setting to evaluate after some package
 has loaded, set them in `:config` flag in `use-package`.
+
