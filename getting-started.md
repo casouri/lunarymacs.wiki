@@ -1,30 +1,31 @@
 
 # Table of Contents
 
-1.  [Packages](#orgb4ea987)
-    1.  [About you private stars](#org9b80b8e)
-    2.  [Inside a star](#orgbced6ec)
-        1.  [package.el](#orgbbe6780)
-        2.  [config.el](#org07cdf5d)
-        3.  [autoload.el or autoload/xxx.el](#org1845caa)
-    3.  [After you made any change](#org7bf0e6c)
-2.  [If anything broke](#org82fffa8)
+1.  [Packages](#orgde64347)
+    1.  [About you private stars](#org8bbd9bb)
+    2.  [Inside a star](#org75f5a9f)
+        1.  [package.el](#org01261c3)
+        2.  [config.el](#org2cea463)
+        3.  [autoload.el or autoload/xxx.el](#org03e0572)
+    3.  [After you made any change](#orgf8051af)
+2.  [If anything broke](#org7daae5e)
 
 The overall structure is very similar to doom-emacs, 
 since I basically modeled after hlisnner.
 
 
-<a id="orgb4ea987"></a>
+<a id="orgde64347"></a>
 
 # Packages
 
-Directory star is bassically modules in doom-emacs and layers in spacemacs.
+Stars are bassically modules in doom-emacs and layers in spacemacs.
 It contains your configurations.
-Each sub-dir in star is grouping dirs. 
+Each sub-dir in `.emacs.d/star` is grouping dirs. 
+e.g. `star/completion`
 Under them are the indivisual stars.
 
 
-<a id="org9b80b8e"></a>
+<a id="org8bbd9bb"></a>
 
 ## About you private stars
 
@@ -32,12 +33,12 @@ You can just put them under star dir.
 Git ignores any star that are not marked "!" in `.gitignore`
 
 
-<a id="orgbced6ec"></a>
+<a id="org75f5a9f"></a>
 
 ## Inside a star
 
 
-<a id="orgbbe6780"></a>
+<a id="org01261c3"></a>
 
 ### package.el
 
@@ -47,15 +48,29 @@ so they will be installed.
 Example:
 
     (package| evil
-              evil-surround
-              evil-matchit)
+    	  evil-surround
+    	  evil-matchit)
 
 
-<a id="org07cdf5d"></a>
+<a id="org2cea463"></a>
 
 ### config.el
 
-Here you define variables, and declare `use-package`, `post-config`, `after` and `pre-init`.
+Here you define variables, and declare
+`use-package`, `post-config`, `after` and `pre-init`.
+
+-   **`use-package|`:** use it as if you are using `use-package`
+-   **`pre-init`:** expressions will be injected into corresponding packages
+
+`use-package :init` flag.
+
+-   **`after`:** a thin wrapper around `with-eval-after-load`, expressions will
+
+run right after the library is loaded, that's before `:config`
+
+-   **`post-config`:** expressions will be injected into corresponding packages
+
+`use-package :config` flag.
 
 Example:
 
@@ -63,7 +78,7 @@ Example:
      :config (evil-mode 1))
     
     (use-package evil-surround
-    :hook (evil-visual-state . (lambda () (global-evil-surround-mode))))
+     :hook (evil-visual-state . (lambda () (global-evil-surround-mode))))
     
     (post-config| some-package
      (evil-match-mode)
@@ -76,14 +91,14 @@ Example:
      (something))
 
 
-<a id="org1845caa"></a>
+<a id="org03e0572"></a>
 
 ### autoload.el or autoload/xxx.el
 
 Here you define you autoload functions.
 
 
-<a id="org7bf0e6c"></a>
+<a id="orgf8051af"></a>
 
 ## After you made any change
 
@@ -97,7 +112,7 @@ Here you define you autoload functions.
     make autoload
 
 
-<a id="org82fffa8"></a>
+<a id="org7daae5e"></a>
 
 # If anything broke
 
