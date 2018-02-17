@@ -1,20 +1,20 @@
 
 # Table of Contents
 
-1.  [Packages](#orgde64347)
-    1.  [About you private stars](#org8bbd9bb)
-    2.  [Inside a star](#org75f5a9f)
-        1.  [package.el](#org01261c3)
-        2.  [config.el](#org2cea463)
-        3.  [autoload.el or autoload/xxx.el](#org03e0572)
-    3.  [After you made any change](#orgf8051af)
-2.  [If anything broke](#org7daae5e)
+1.  [Packages](#org75fca88)
+    1.  [About you private stars](#org8813c96)
+    2.  [Inside a star](#org23851da)
+        1.  [package.el](#org7dfc4a1)
+        2.  [config.el](#org9309943)
+        3.  [autoload.el or autoload/xxx.el](#org35985bf)
+    3.  [After you made any change](#orgd184651)
+2.  [If anything broke](#org8f58816)
 
 The overall structure is very similar to doom-emacs, 
 since I basically modeled after hlisnner.
 
 
-<a id="orgde64347"></a>
+<a id="org75fca88"></a>
 
 # Packages
 
@@ -25,7 +25,7 @@ e.g. `star/completion`
 Under them are the indivisual stars.
 
 
-<a id="org8bbd9bb"></a>
+<a id="org8813c96"></a>
 
 ## About you private stars
 
@@ -33,12 +33,12 @@ You can just put them under star dir.
 Git ignores any star that are not marked "!" in `.gitignore`
 
 
-<a id="org75f5a9f"></a>
+<a id="org23851da"></a>
 
 ## Inside a star
 
 
-<a id="org01261c3"></a>
+<a id="org7dfc4a1"></a>
 
 ### package.el
 
@@ -52,7 +52,7 @@ Example:
     	  evil-matchit)
 
 
-<a id="org2cea463"></a>
+<a id="org9309943"></a>
 
 ### config.el
 
@@ -60,15 +60,15 @@ Here you define variables, and declare
 `use-package`, `post-config`, `after` and `pre-init`.
 
 -   **`use-package|`:** use it as if you are using `use-package`
--   **`pre-init`:** expressions will be injected into corresponding packages
+-   **`pre-init|`:** expressions will be injected into corresponding packages
 
 `use-package :init` flag.
 
--   **`after`:** a thin wrapper around `with-eval-after-load`, expressions will
+-   **`after|`:** a thin wrapper around `with-eval-after-load`, expressions will
 
 run right after the library is loaded, that's before `:config`
 
--   **`post-config`:** expressions will be injected into corresponding packages
+-   **`post-config|`:** expressions will be injected into corresponding packages
 
 `use-package :config` flag.
 
@@ -91,14 +91,14 @@ Example:
      (something))
 
 
-<a id="org03e0572"></a>
+<a id="org35985bf"></a>
 
 ### autoload.el or autoload/xxx.el
 
 Here you define you autoload functions.
 
 
-<a id="orgf8051af"></a>
+<a id="orgd184651"></a>
 
 ## After you made any change
 
@@ -112,7 +112,7 @@ Here you define you autoload functions.
     make autoload
 
 
-<a id="org7daae5e"></a>
+<a id="org8f58816"></a>
 
 # If anything broke
 
