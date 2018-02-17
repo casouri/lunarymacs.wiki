@@ -3,9 +3,17 @@
 
 
 
-You can set some customizations using `customize` macro.
+Most of the settings should be in `config.el` in stars.
 
-For example in `init.example.el`:
+However, for some settings that you want to change by your mood,
+such as theme and font, you can expose an api and set them in `init.el`.
+
+-   Before loading `package.el` and `config.el`
+    Set them in init.el.
+-   After loading `package.e` and `config.el` and all package loaded.
+    Use `customize` macro.
+
+For example in `init.el`:
 
     (customize| 
      (setq moon-maximize-on-startup t)
@@ -13,26 +21,9 @@ For example in `init.example.el`:
      (setq moon-insert-state-cursor-color spacemacs-yellow)
     )
 
-I set cursor color for normal state to white, 
-and yellow for insert state. There is also `doom-blue` that you can use.
+It sets cursor color of normal state to white, 
+that of insert state to yellow. 
+There is also `doom-blue` and a bunch of colors that you can use.
 
-These colors are all in `moon-color-book`.
-There are: 
-
-    (doom-blue spacemacs-yellow 
-    lunary-white spacemacs-gray 
-    spacemacs-green spacemacs-light-purple 
-    spacemacs-dark-purple powerline-blue 
-    poweline-green poweline-yellow mac-red 
-    mac-green mac-yellow)
-
-**When does customize evaluate?**
-
-All the expressions declared by `customize|` are evaluated in `moon-post-init-hook`.
-So it's after every `config.el` and `package.el` are loaded 
-and all `use-package` are evaluated (in `moon-grand-use-package-call`).
-
-But I don't see any use of it outside `init.el`, if you want to set seom variables,
-set them in `config.el`. If you want some setting to evaluate after some package
-has loaded, set them in `:config` flag in `use-package`.
+These colors are all in `moon-color-book`. Check them out.
 
