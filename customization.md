@@ -1,12 +1,17 @@
 
 # Table of Contents
 
-1.  [Other customizations](#orgee9fd83)
+
 
 Most of the settings should be in `config.el` in stars.
 
 However, for some settings that you want to change by your mood,
-such as theme and font, you can expose an api and set them in `init.el`.
+you can expose APIs and set them in `init.el`.
+
+For theme and font, there are some helpers defined already.
+Check them out in the [next page](https://github.com/casouri/lunarymacs/wiki/helper).
+
+In `init.el`:
 
 -   Before loading `package.el` and `config.el`.
     
@@ -28,15 +33,6 @@ that of insert state to yellow.
 There is also `doom-blue` and a bunch of colors that you can use.
 
 These colors are all in `moon-color-book`. Check them out.
-
-
-<a id="orgee9fd83"></a>
-
-# Other customizations
-
-There are some helpers for changing ans setting theme and font.
-
-Check them out in the [next page](https://github.com/casouri/lunarymacs/wiki/helper).
 
 ---
 
