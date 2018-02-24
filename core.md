@@ -1,75 +1,75 @@
 
 # Table of Contents
 
-1.  [init.el](#org44dd7b7)
-2.  [core.el](#org4b0eba7)
-    1.  [moon-finalize](#org45f27b5)
-    2.  [Important note](#org9c8715f)
-3.  [core-package.el](#orgfcee64c)
-    1.  [functions](#org7350482)
-        1.  [moon-initialize](#org7baada5)
-        2.  [moon-initialize-load-path](#orgf7d9c5a)
-        3.  [moon-initialize-star](#orgeac3440)
-        4.  [moon-load-autoload](#orgf814f18)
-        5.  [moon-load-package](#orgd7b5964)
-        6.  [moon-load-config](#orge2a5cf4)
-        7.  [moon-grand-use-package-call](#org1241f0b)
-    2.  [macros](#org5051058)
-        1.  [load|](#org90eeac4)
-        2.  [package|](#orgc6c3a34)
-        3.  [moon|](#org7ee3d50)
-        4.  [post-config|](#org389caea)
-        5.  [pre-init|](#orgcc21cc2)
-        6.  [use-pacakge|](#orge90e717)
-        7.  [after|](#org22f2db4)
-    3.  [commands](#org514becd)
-        1.  [moon/install-package](#org87e4520)
-        2.  [moon/update-package](#orgaa77454)
-        3.  [moon/generate-autoload-file](#orgce8884c)
-4.  [core-ui.el](#org670d008)
+1.  [init.el](#org598c93b)
+2.  [core.el](#org40c9bb2)
+    1.  [moon-finalize](#org696c220)
+    2.  [Important note](#org85b2a3f)
+3.  [core-package.el](#org55197ce)
+    1.  [functions](#org2675fd9)
+        1.  [moon-initialize](#orgf05dbe6)
+        2.  [moon-initialize-load-path](#org436259a)
+        3.  [moon-initialize-star](#orgebe89cf)
+        4.  [moon-load-autoload](#org32e2baf)
+        5.  [moon-load-package](#orgca0ec10)
+        6.  [moon-load-config](#org1d20813)
+        7.  [moon-grand-use-package-call](#orga5c06a4)
+    2.  [macros](#orgf9a0458)
+        1.  [load|](#org2ad7235)
+        2.  [package|](#orgc404328)
+        3.  [moon|](#org27347ee)
+        4.  [post-config|](#org448eb9c)
+        5.  [pre-init|](#org8de0829)
+        6.  [use-pacakge|](#org0c4d6b5)
+        7.  [after|](#orgb99ec81)
+    3.  [commands](#org8fbecaa)
+        1.  [moon/install-package](#orgc041d9b)
+        2.  [moon/update-package](#org1b9b7e8)
+        3.  [moon/generate-autoload-file](#org095b5a9)
+4.  [core-ui.el](#org1ca59ac)
 
 
 
-<a id="org44dd7b7"></a>
+<a id="org598c93b"></a>
 
 # init.el
 
 It just loads `core.el` and declare all the stars with `moon|` macro.
 
 
-<a id="org4b0eba7"></a>
+<a id="org40c9bb2"></a>
 
 # core.el
 
 First I sets a bunch of variables, like path and hooks.
 Then it initialize by:
 
--   load [core-package](#orgfcee64c) for some functions and macros.
+-   load [core-package](#org55197ce) for some functions and macros.
 -   set `gc-cons-threshol` for faster starup
--   load other core files(just [core-ui](#org670d008))
+-   load other core files(just [core-ui](#org1ca59ac))
 -   defun `moon-finalize` which take contains all the init procedures
 -   add `moon-finalize` to `emacs-starup-hook` so all init will be started
 
 after `moon|` macro in `init.el`
 
 
-<a id="org45f27b5"></a>
+<a id="org696c220"></a>
 
 ## moon-finalize
 
--   run [moon-initialize](#org7baada5), [moon-initialize-load-path](#orgf7d9c5a) (doesn't do anything)
+-   run [moon-initialize](#orgf05dbe6), [moon-initialize-load-path](#org436259a) (doesn't do anything)
 
-and [moon-initialize-star](#orgeac3440)
+and [moon-initialize-star](#orgebe89cf)
 
 -   run `moon-init-hook` and `moon-post-init-hook`
 -   set `gc-con` back to normal
 
 
-<a id="org9c8715f"></a>
+<a id="org85b2a3f"></a>
 
 ## Important note
 
-1.  All initilization of stars are done in [moon-finalize](#org45f27b5),
+1.  All initilization of stars are done in [moon-finalize](#org696c220),
 
 therefore, after `init.el` is loaded and after command-line
 are processed.
@@ -79,7 +79,7 @@ are processed.
 run after stars are loaded.
 
 
-<a id="orgfcee64c"></a>
+<a id="org55197ce"></a>
 
 # core-package.el
 
@@ -87,19 +87,19 @@ Declares all the core functions and macros used in star configs,
 and some variable used by those functions.
 
 
-<a id="org7350482"></a>
+<a id="org2675fd9"></a>
 
 ## functions
 
 
-<a id="org7baada5"></a>
+<a id="orgf05dbe6"></a>
 
 ### moon-initialize
 
 It literally just calls `package-initialize`. I told you this config is (too) simple.
 
 
-<a id="orgf7d9c5a"></a>
+<a id="org436259a"></a>
 
 ### moon-initialize-load-path
 
@@ -108,40 +108,40 @@ this function just add `~/.emacs.d/.local` to load path for autoload file
 extracted from star autoloads to work.
 
 
-<a id="orgeac3440"></a>
+<a id="orgebe89cf"></a>
 
 ### moon-initialize-star
 
 This function loads all the stars, i.e. all the packages.
-It calls [moon-load-autoload](#orgf814f18), [moon-load-package](#orgd7b5964), [moon-load-config](#orge2a5cf4), and [moon-grand-use-package-call](#org1241f0b).
+It calls [moon-load-autoload](#org32e2baf), [moon-load-package](#orgca0ec10), [moon-load-config](#org1d20813), and [moon-grand-use-package-call](#orga5c06a4).
 then require `use-package`, finally call a function `moon-grand-use-package-call`.
 The function got it name becaue all the `use-package` declared in `config.el` in stars
 are added to it and executed together when `moon-grand-use-package-call` is evaluated.
 
 
-<a id="orgf814f18"></a>
+<a id="org32e2baf"></a>
 
 ### moon-load-autoload
 
-It just loads `~/.emacs.d/.local/autoloads.el` that are generated by [moon/generate-autoload-file](#orgce8884c)
+It just loads `~/.emacs.d/.local/autoloads.el` that are generated by [moon/generate-autoload-file](#org095b5a9)
 So all the autoload functions you declared in `autoload.el` or `autoload/xxx.el` in stars are loaded.
 
 
-<a id="orgd7b5964"></a>
+<a id="orgca0ec10"></a>
 
 ### moon-load-package
 
 It craw through you star dir and loads all the `package.el`
 
 
-<a id="orge2a5cf4"></a>
+<a id="org1d20813"></a>
 
 ### moon-load-config
 
 It craw through you star dir and loads all the `config.el`
 
 
-<a id="org1241f0b"></a>
+<a id="orga5c06a4"></a>
 
 ### moon-grand-use-package-call
 
@@ -150,36 +150,36 @@ All the (use-package| xxx blah blah blah) will be expanded into
     (use-package xxx blah blah blab :init (pre-init-xxx) :config (post-config-xxx))
 
 and appended to this function.
-Then this function is called in [moon-initialize-star](#orgeac3440).
+Then this function is called in [moon-initialize-star](#orgebe89cf).
 
 
-<a id="org5051058"></a>
+<a id="orgf9a0458"></a>
 
 ## macros
 
 
-<a id="org90eeac4"></a>
+<a id="org2ad7235"></a>
 
 ### load|
 
 Just load file with a relative path to the current file.
 
 
-<a id="orgc6c3a34"></a>
+<a id="orgc404328"></a>
 
 ### package|
 
-Add package to `moon-package-list` so They will be installed by [moon/install-packages](#org87e4520)
+Add package to `moon-package-list` so They will be installed by [moon/install-packages](#orgc041d9b)
 
 
-<a id="org7ee3d50"></a>
+<a id="org27347ee"></a>
 
 ### moon|
 
 Add stars to `moon-star-list`
 
 
-<a id="org389caea"></a>
+<a id="org448eb9c"></a>
 
 ### post-config|
 
@@ -187,7 +187,7 @@ Add expressions to `post-config-xxx` function
 so they will be called in `use-package`'s `:config` flag
 
 
-<a id="orgcc21cc2"></a>
+<a id="org8de0829"></a>
 
 ### pre-init|
 
@@ -195,7 +195,7 @@ Add expressions to `pre-init-xxx` function
 so they will be called in `use-package`'s `:init` flag
 
 
-<a id="orge90e717"></a>
+<a id="org0c4d6b5"></a>
 
 ### use-pacakge|
 
@@ -203,7 +203,7 @@ It create a `(use-package blah blah :init pre-init-xxx :config post-config-xxx)`
 and add that to `=moon-grand-use-package-call`
 
 
-<a id="org22f2db4"></a>
+<a id="orgb99ec81"></a>
 
 ### after|
 
@@ -213,33 +213,33 @@ Expressions inside will be called right after the library is loaded,
 before \`post-config|' but after \`pro-init'.
 
 
-<a id="org514becd"></a>
+<a id="org8fbecaa"></a>
 
 ## commands
 
 
-<a id="org87e4520"></a>
+<a id="orgc041d9b"></a>
 
 ### moon/install-package
 
 install package in `moon-package-list`
 
 
-<a id="orgaa77454"></a>
+<a id="org1b9b7e8"></a>
 
 ### moon/update-package
 
 update all installed packages
 
 
-<a id="orgce8884c"></a>
+<a id="org095b5a9"></a>
 
 ### moon/generate-autoload-file
 
 extract all the autoload files from stars to `~/.emacs.d/.local/autoloads.el`
 
 
-<a id="org670d008"></a>
+<a id="org1ca59ac"></a>
 
 # core-ui.el
 
@@ -247,6 +247,8 @@ set come basic variables and system-wise functions and hooks.
 
 It contains tools of font, theme, corlor and homepage.
 
+  
 [Previous page ( ﾟДﾟ)ﾉ](https://github.com/casouri/lunarymacs/wiki/helper)
+
 [Next page (￣▽￣)ノ](https://github.com/casouri/lunarymacs/wiki/convention)
 

@@ -13,5 +13,6 @@ If you have a better convention, please tell me! :smile:
 4.  macros are represented by `macro|`.
 5.  represent commands with `moon/xxx`.
 
+  
 [Previous page ( ﾟДﾟ)ﾉ](https://github.com/casouri/lunarymacs/wiki/core)
 
