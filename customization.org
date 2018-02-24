@@ -1,5 +1,5 @@
 #+TITLE: Customization
-#+OPTIONS: html-postamble:nil
+
 
 Most of the settings should be in =config.el= in stars.
 
@@ -22,8 +22,8 @@ For example in =init.el=:
 #+BEGIN_SRC lisp
 (customize| 
  (setq moon-maximize-on-startup t)
- (fset moon-normal-state-cursor-color (lambda () lunary-white))
- (fset moon-insert-state-cursor-color (lambda () spacemacs-yellow))
+ (setq moon-normal-state-cursor-color (lambda () lunary-white))
+ (setq moon-insert-state-cursor-color (lambda () spacemacs-yellow))
 )
 #+END_SRC
 
@@ -38,8 +38,10 @@ These colors are all in =moon-color-book=. Check them out.
 
 -----
 
-#+ATTR_HTML: :style align:left;
+#+HTML:<div align=left>
 [[https://github.com/casouri/lunarymacs/wiki/getting-started][<<< Previous page ( ﾟДﾟ)ﾉ <<<]]
+#+HTML:</div>
 
-#+ATTR_HTML: :style align:right;
+#+HTML:<div align=right>
 [[https://github.com/casouri/lunarymacs/wiki/helper][>>> Next page (￣▽￣)ノ >>>]]
+#+HTML:</div>

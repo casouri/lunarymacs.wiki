@@ -70,15 +70,11 @@ Here you define you autoload functions.
 # to install package and reload autoload
 make 
 
-# print out all the avaliable functions
-make help
-
 # all avaliable functions
 make install
 make update
 make autoremove
 make autoload
-make clean
 #+END_SRC
 
 * If anything broke
@@ -86,5 +82,6 @@ Report an issue.
 
 -----
 
-#+ATTR_HTML: :style float:left;
+#+HTML:<div align=right>
 [[https://github.com/casouri/lunarymacs/wiki/customization][>>> Next page (￣▽￣)ノ >>>]]
+#+HTML:</div>
