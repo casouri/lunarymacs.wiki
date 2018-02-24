@@ -1,4 +1,4 @@
-Welcome to the lunarymacs wiki!
+Welcome to the lunarymacs wiki! Read through the first three pages and you are good to go.
 
 * [Getting started](https://github.com/casouri/lunarymacs/wiki/getting-started)
 
