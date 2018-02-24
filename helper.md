@@ -1,20 +1,20 @@
 
 # Table of Contents
 
-1.  [Defined in core](#orga0ff4c2)
-    1.  [Commands](#org8e64df9)
-        1.  [moon/switch-theme](#org1cf8946)
-        2.  [moon/load-font](#orge4867ed)
-        3.  [moon/rename-file](#orgc651910)
-    2.  [Macros](#orgb080265)
-        1.  [customize|](#orgf83a24d)
-        2.  [moon-set-font|](#orgba98b06)
-        3.  [change-cursor-on-hook|](#orgacf5c6a)
-        4.  [add-hook-for-once|](#org861bee3)
-        5.  [delay-load|](#orgc023d35)
-        6.  [load|](#org9086f66)
-        7.  [async-load|](#org2d6ec3a)
-    3.  [Functions](#orga405cea)
+1.  [Defined in core](#orgf03e3ae)
+    1.  [Commands](#org2960ed0)
+        1.  [moon/switch-theme](#org07b5559)
+        2.  [moon/load-font](#orgc01beca)
+        3.  [moon/rename-file](#orga30bc74)
+    2.  [Macros](#org33360e0)
+        1.  [customize|](#org9a91154)
+        2.  [moon-set-font|](#org97904a5)
+        3.  [change-cursor-on-hook|](#orgb6dfd5c)
+        4.  [add-hook-for-once|](#orgcaa7051)
+        5.  [delay-load|](#org07493a3)
+        6.  [load|](#org3e850d9)
+        7.  [async-load|](#org1c87988)
+    3.  [Functions](#orgbdde83d)
 
 You have seen `moon|`, `use-package|`, 
 `package|`, `pre-init|`,
@@ -26,7 +26,7 @@ when configuring Emacs.
 Use C-h f to find documentation about them.
 
 
-<a id="orga0ff4c2"></a>
+<a id="orgf03e3ae"></a>
 
 # Defined in core
 
@@ -35,12 +35,12 @@ Other helpers may be in a star so you have to enable that star
 to use them.
 
 
-<a id="org8e64df9"></a>
+<a id="org2960ed0"></a>
 
 ## Commands
 
 
-<a id="org1cf8946"></a>
+<a id="org07b5559"></a>
 
 ### moon/switch-theme
 
@@ -49,7 +49,7 @@ Default value of `moon-toggle-theme-list` is
 '(spacemacs-dark spacemacs-light)
 
 
-<a id="orge4867ed"></a>
+<a id="orgc01beca"></a>
 
 ### moon/load-font
 
@@ -61,7 +61,7 @@ Each element is an alist with the form:
 (name . (moon-set-font| :family "family" :weight ’weight))
 
 
-<a id="orgc651910"></a>
+<a id="orga30bc74"></a>
 
 ### moon/rename-file
 
@@ -71,19 +71,19 @@ Each element is an alist with the form:
 rename the current file
 
 
-<a id="orgb080265"></a>
+<a id="org33360e0"></a>
 
 ## Macros
 
 
-<a id="orgf83a24d"></a>
+<a id="org9a91154"></a>
 
 ### customize|
 
 It is explained in [customization](https://github.com/casouri/lunarymacs/wiki/customization) tab.
 
 
-<a id="orgba98b06"></a>
+<a id="org97904a5"></a>
 
 ### moon-set-font|
 
@@ -92,7 +92,7 @@ Set font. Accepts \`font-spec' arguments.
 e.g. :family :weight :size etc.
 
 
-<a id="orgacf5c6a"></a>
+<a id="orgb6dfd5c"></a>
 
 ### change-cursor-on-hook|
 
@@ -103,7 +103,7 @@ This way to change change cursor color depend on current theme
 or something else
 
 
-<a id="org861bee3"></a>
+<a id="orgcaa7051"></a>
 
 ### add-hook-for-once|
 
@@ -111,7 +111,7 @@ Add FUNC to HOOK. And remove FUNC from HOOK at first call of FUNC.
 Could be uedful for lazy loading.
 
 
-<a id="orgc023d35"></a>
+<a id="org07493a3"></a>
 
 ### delay-load|
 
@@ -119,14 +119,14 @@ Add FUNC to \`after-change-major-mode-hook'
 and remove FUNC from the hook at first call.
 
 
-<a id="org9086f66"></a>
+<a id="org3e850d9"></a>
 
 ### load|
 
 Just load a file relative to current file's path.
 
 
-<a id="org2d6ec3a"></a>
+<a id="org1c87988"></a>
 
 ### async-load|
 
@@ -141,13 +141,21 @@ Use example:
     (use-package| PACKAGE :init (async-load| PACKAGE)
 
 
-<a id="orga405cea"></a>
+<a id="orgbdde83d"></a>
 
 ## Functions
 
 ---
 
-[Previous page ( ﾟДﾟ)ﾉ](https://github.com/casouri/lunarymacs/wiki/customization)
+<div align=left>
 
-[Next page (￣▽￣)ノ](https://github.com/casouri/lunarymacs/wiki/core)
+[<<< Previous page ( ﾟДﾟ)ﾉ <<<](https://github.com/casouri/lunarymacs/wiki/customization)
+
+</div>
+
+<div align=right>
+
+[>>> Next page (￣▽￣)ノ >>>](https://github.com/casouri/lunarymacs/wiki/core)
+
+</div>
 

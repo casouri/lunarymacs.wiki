@@ -1,7 +1,7 @@
 
 # Table of Contents
 
-1.  [Other customizations](#org101fb2f)
+1.  [Other customizations](#org7a038a4)
 
 Most of the settings should be in `config.el` in stars.
 
@@ -30,7 +30,7 @@ There is also `doom-blue` and a bunch of colors that you can use.
 These colors are all in `moon-color-book`. Check them out.
 
 
-<a id="org101fb2f"></a>
+<a id="org7a038a4"></a>
 
 # Other customizations
 
@@ -40,7 +40,15 @@ Check them out in the [next page](https://github.com/casouri/lunarymacs/wiki/hel
 
 ---
 
-[Previous page ( ﾟДﾟ)ﾉ](https://github.com/casouri/lunarymacs/wiki/getting-started)
+<div align=left>
 
-[Next page (￣▽￣)ノ](https://github.com/casouri/lunarymacs/wiki/helper)
+[<<< Previous page ( ﾟДﾟ)ﾉ <<<](https://github.com/casouri/lunarymacs/wiki/getting-started)
+
+</div>
+
+<div align=right>
+
+[>>> Next page (￣▽￣)ノ >>>](https://github.com/casouri/lunarymacs/wiki/helper)
+
+</div>
 

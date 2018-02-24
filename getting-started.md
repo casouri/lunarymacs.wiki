@@ -1,20 +1,20 @@
 
 # Table of Contents
 
-1.  [Packages](#org7a4caac)
-    1.  [About you private stars](#org007c626)
-    2.  [Inside a star](#orgdc26192)
-        1.  [package.el](#orga70e028)
-        2.  [config.el](#orgd54580d)
-        3.  [autoload.el or autoload/xxx.el](#org8f0e87a)
-    3.  [After you made any change](#org695a2f9)
-2.  [If anything broke](#org8fb0fe6)
+1.  [Packages](#org770b565)
+    1.  [About you private stars](#orgb277daf)
+    2.  [Inside a star](#org3c9b8ca)
+        1.  [package.el](#org381076b)
+        2.  [config.el](#orgf0a5dbf)
+        3.  [autoload.el or autoload/xxx.el](#org60c2098)
+    3.  [After you made any change](#org8afec95)
+2.  [If anything broke](#orgba51b1e)
 
 The overall structure is very similar to doom-emacs, 
 since I basically modeled after hlisnner.
 
 
-<a id="org7a4caac"></a>
+<a id="org770b565"></a>
 
 # Packages
 
@@ -25,7 +25,7 @@ e.g. `star/completion`
 Under them are the indivisual stars.
 
 
-<a id="org007c626"></a>
+<a id="orgb277daf"></a>
 
 ## About you private stars
 
@@ -33,12 +33,12 @@ You can just put them under star dir.
 Git ignores any star that are not marked "!" in `.gitignore`
 
 
-<a id="orgdc26192"></a>
+<a id="org3c9b8ca"></a>
 
 ## Inside a star
 
 
-<a id="orga70e028"></a>
+<a id="org381076b"></a>
 
 ### package.el
 
@@ -52,7 +52,7 @@ Example:
     	  evil-matchit)
 
 
-<a id="orgd54580d"></a>
+<a id="orgf0a5dbf"></a>
 
 ### config.el
 
@@ -91,14 +91,14 @@ Example:
      (something))
 
 
-<a id="org8f0e87a"></a>
+<a id="org60c2098"></a>
 
 ### autoload.el or autoload/xxx.el
 
 Here you define you autoload functions.
 
 
-<a id="org695a2f9"></a>
+<a id="org8afec95"></a>
 
 ## After you made any change
 
@@ -112,7 +112,7 @@ Here you define you autoload functions.
     make autoload
 
 
-<a id="org8fb0fe6"></a>
+<a id="orgba51b1e"></a>
 
 # If anything broke
 
@@ -120,5 +120,9 @@ Report an issue.
 
 ---
 
-[Next page (￣▽￣)ノ](https://github.com/casouri/lunarymacs/wiki/customization)
+<div align=right>
+
+[>>> Next page (￣▽￣)ノ >>>](https://github.com/casouri/lunarymacs/wiki/customization)
+
+</div>
 

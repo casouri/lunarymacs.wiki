@@ -15,5 +15,9 @@ If you have a better convention, please tell me! :smile:
 
 ---
 
-[Previous page ( ﾟДﾟ)ﾉ](https://github.com/casouri/lunarymacs/wiki/core)
+<div align=left>
+
+[<<< Previous page ( ﾟДﾟ)ﾉ <<<](https://github.com/casouri/lunarymacs/wiki/core)
+
+</div>
 
