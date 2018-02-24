@@ -24,8 +24,8 @@ For example in `init.el`:
 
     (customize| 
      (setq moon-maximize-on-startup t)
-     (setq moon-normal-state-cursor-color (lambda () lunary-white))
-     (setq moon-insert-state-cursor-color (lambda () spacemacs-yellow))
+     (fset moon-normal-state-cursor-color (lambda () lunary-white))
+     (fset moon-insert-state-cursor-color (lambda () spacemacs-yellow))
     )
 
 It sets cursor color of normal state to white, 
