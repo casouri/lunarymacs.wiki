@@ -1,6 +1,6 @@
 Welcome to the lunarymacs wiki!
 
-* [getting started](https://github.com/casouri/lunarymacs/wiki/getting-started)
+* [Getting started](https://github.com/casouri/lunarymacs/wiki/getting-started)
 
 * [Customization](https://github.com/casouri/lunarymacs/wiki/customization)
 
