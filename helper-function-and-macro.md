@@ -1,11 +1,11 @@
 
 # Table of Contents
 
-1.  [customize|](#orge7de331)
-2.  [moon-set-font|](#orgbc1d9da)
-3.  [change-cursor-on-hook|](#orgd600eeb)
-4.  [add-hook-for-once|](#orgd86449c)
-5.  [load|](#orgfdda498)
+1.  [customize|](#orgc9d74db)
+2.  [moon-set-font|](#org37df80d)
+3.  [change-cursor-on-hook|](#org848b961)
+4.  [add-hook-for-once|](#org424cd72)
+5.  [load|](#org19252ba)
 
 You have seen `moon`, `use-package`, `package|`, `pre-init`, and `post-config` macro.
 
@@ -14,29 +14,29 @@ However, there are some other macro and functions that can aid you when configur
 Use C-h f to find documentation about them.
 
 
-<a id="orge7de331"></a>
+<a id="orgc9d74db"></a>
 
 # customize|
 
 It is explained in customize tab.
 
 
-<a id="orgbc1d9da"></a>
+<a id="org37df80d"></a>
 
 # moon-set-font|
 
 
-<a id="orgd600eeb"></a>
+<a id="org848b961"></a>
 
 # change-cursor-on-hook|
 
 
-<a id="orgd86449c"></a>
+<a id="org424cd72"></a>
 
 # add-hook-for-once|
 
 
-<a id="orgfdda498"></a>
+<a id="org19252ba"></a>
 
 # load|
 
