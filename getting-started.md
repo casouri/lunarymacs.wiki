@@ -1,20 +1,20 @@
 
 # Table of Contents
 
-1.  [Packages](#org9d77b4e)
-    1.  [About you private stars](#org8160aad)
-    2.  [Inside a star](#orgde33063)
-        1.  [package.el](#org51e97b0)
-        2.  [config.el](#org88c0654)
-        3.  [autoload.el or autoload/xxx.el](#org4219cfa)
-    3.  [After you made any change](#org2d7b47d)
-2.  [If anything broke](#org30826ce)
+1.  [Packages](#orgfa1b27f)
+    1.  [About you private stars](#org41dce6c)
+    2.  [Inside a star](#org73b4010)
+        1.  [package.el](#org8e9ee8d)
+        2.  [config.el](#org4cbe881)
+        3.  [autoload.el or autoload/xxx.el](#org65da088)
+    3.  [After you made any change](#orgd8b4b30)
+2.  [If anything broke](#org4ed4859)
 
 The overall structure is very similar to doom-emacs, 
 since I basically modeled after hlisnner.
 
 
-<a id="org9d77b4e"></a>
+<a id="orgfa1b27f"></a>
 
 # Packages
 
@@ -25,7 +25,7 @@ e.g. `star/completion`
 Under them are the indivisual stars.
 
 
-<a id="org8160aad"></a>
+<a id="org41dce6c"></a>
 
 ## About you private stars
 
@@ -33,12 +33,12 @@ You can just put them under star dir.
 Git ignores any star that are not marked "!" in `.gitignore`
 
 
-<a id="orgde33063"></a>
+<a id="org73b4010"></a>
 
 ## Inside a star
 
 
-<a id="org51e97b0"></a>
+<a id="org8e9ee8d"></a>
 
 ### package.el
 
@@ -52,7 +52,7 @@ Example:
     	  evil-matchit)
 
 
-<a id="org88c0654"></a>
+<a id="org4cbe881"></a>
 
 ### config.el
 
@@ -91,14 +91,14 @@ Example:
      (something))
 
 
-<a id="org4219cfa"></a>
+<a id="org65da088"></a>
 
 ### autoload.el or autoload/xxx.el
 
 Here you define you autoload functions.
 
 
-<a id="org2d7b47d"></a>
+<a id="orgd8b4b30"></a>
 
 ## After you made any change
 
@@ -112,7 +112,7 @@ Here you define you autoload functions.
     make autoload
 
 
-<a id="org30826ce"></a>
+<a id="org4ed4859"></a>
 
 # If anything broke
 
