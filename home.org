@@ -1,3 +1,5 @@
+#+TITLE: Home
+
 Welcome to the lunarymacs wiki! 
 
 Read through the *first three pages* and you are good to go.
