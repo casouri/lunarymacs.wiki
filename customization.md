@@ -1,7 +1,7 @@
 
 # Table of Contents
 
-1.  [Other customizations](#org9dae431)
+1.  [Other customizations](#orgee9fd83)
 
 Most of the settings should be in `config.el` in stars.
 
@@ -30,7 +30,7 @@ There is also `doom-blue` and a bunch of colors that you can use.
 These colors are all in `moon-color-book`. Check them out.
 
 
-<a id="org9dae431"></a>
+<a id="orgee9fd83"></a>
 
 # Other customizations
 
