@@ -12,6 +12,5 @@ If you have a better convention, please tell me! :smile:
 
 -----
 
-#+HTML:<div align=left>
+#+ATTR_HTML: :style float:left;
 [[https://github.com/casouri/lunarymacs/wiki/core][<<< Previous page ( ﾟДﾟ)ﾉ <<<]]
-#+HTML:</div>

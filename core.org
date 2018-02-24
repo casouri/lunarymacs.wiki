@@ -113,10 +113,8 @@ It contains tools of font, theme, corlor and homepage.
 
 -----
 
-#+HTML:<div align=left>
+#+ATTR_HTML: :style float:left;
 [[https://github.com/casouri/lunarymacs/wiki/helper][<<< Previous page ( ﾟДﾟ)ﾉ <<<]]
-#+HTML:</div>
 
-#+HTML:<div align=right>
+#+ATTR_HTML: :style float:right;
 [[https://github.com/casouri/lunarymacs/wiki/convention][>>> Next page (￣▽￣)ノ >>>]]
-#+HTML:</div>

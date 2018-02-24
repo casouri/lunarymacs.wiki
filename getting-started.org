@@ -82,6 +82,5 @@ Report an issue.
 
 -----
 
-#+HTML:<div align=right>
+#+ATTR_HTML: :style float:left;
 [[https://github.com/casouri/lunarymacs/wiki/customization][>>> Next page (￣▽￣)ノ >>>]]
-#+HTML:</div>

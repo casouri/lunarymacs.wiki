@@ -89,16 +89,8 @@ Use example:
 
 -----
 
-#+HTML:<div align=left>
+#+ATTR_HTML: :style float:left;
 [[https://github.com/casouri/lunarymacs/wiki/customization][<<< Previous page ( ﾟДﾟ)ﾉ <<<]]
-#+HTML:</div>
 
-#+HTML:<div align=right>
+#+ATTR_HTML: :style float:right;
 [[https://github.com/casouri/lunarymacs/wiki/core][>>> Next page (￣▽￣)ノ >>>]]
-#+HTML:</div>
-
-# #+ATTR_HTML: :style float:left;
-# [[https://github.com/casouri/lunarymacs/wiki/customization][<<< Previous page ( ﾟДﾟ)ﾉ <<<]]
-
-# #+ATTR_HTML: :style float:right;
-# [[https://github.com/casouri/lunarymacs/wiki/core][>>> Next page (￣▽￣)ノ >>>]]
