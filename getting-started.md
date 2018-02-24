@@ -1,20 +1,20 @@
 
 # Table of Contents
 
-1.  [Packages](#org72354f8)
-    1.  [About you private stars](#org0f65880)
-    2.  [Inside a star](#org97e8be8)
-        1.  [package.el](#orgcc1e9f2)
-        2.  [config.el](#org36cefd1)
-        3.  [autoload.el or autoload/xxx.el](#org03f6afc)
-    3.  [After you made any change](#orga24c9c7)
-2.  [If anything broke](#org7e70496)
+1.  [Packages](#orga741491)
+    1.  [About you private stars](#orgbcd142b)
+    2.  [Inside a star](#org45d13f5)
+        1.  [package.el](#org8391c72)
+        2.  [config.el](#orge7c4fb4)
+        3.  [autoload.el or autoload/xxx.el](#orgd9c061d)
+    3.  [After you made any change](#org6a0e6b4)
+2.  [If anything broke](#org2b976df)
 
 The overall structure is very similar to doom-emacs, 
 since I basically modeled after hlisnner.
 
 
-<a id="org72354f8"></a>
+<a id="orga741491"></a>
 
 # Packages
 
@@ -25,7 +25,7 @@ e.g. `star/completion`
 Under them are the indivisual stars.
 
 
-<a id="org0f65880"></a>
+<a id="orgbcd142b"></a>
 
 ## About you private stars
 
@@ -33,12 +33,12 @@ You can just put them under star dir.
 Git ignores any star that are not marked "!" in `.gitignore`
 
 
-<a id="org97e8be8"></a>
+<a id="org45d13f5"></a>
 
 ## Inside a star
 
 
-<a id="orgcc1e9f2"></a>
+<a id="org8391c72"></a>
 
 ### package.el
 
@@ -52,7 +52,7 @@ Example:
     	  evil-matchit)
 
 
-<a id="org36cefd1"></a>
+<a id="orge7c4fb4"></a>
 
 ### config.el
 
@@ -64,7 +64,7 @@ Here you define variables, and declare
 
 `use-package :init` flag.
 
--   **`after|`:** a thin wrapper around `with-eval-after-load`, expressions will
+-   **`after-load|`:** a thin wrapper around `with-eval-after-load`, expressions will
 
 run right after the library is loaded, that's before `:config`
 
@@ -91,14 +91,14 @@ Example:
      (something))
 
 
-<a id="org03f6afc"></a>
+<a id="orgd9c061d"></a>
 
 ### autoload.el or autoload/xxx.el
 
 Here you define you autoload functions.
 
 
-<a id="orga24c9c7"></a>
+<a id="org6a0e6b4"></a>
 
 ## After you made any change
 
@@ -112,7 +112,7 @@ Here you define you autoload functions.
     make autoload
 
 
-<a id="org7e70496"></a>
+<a id="org2b976df"></a>
 
 # If anything broke
 
