@@ -1,7 +1,7 @@
 
 # Table of Contents
 
-1.  [Other customizations](#orga4a0c2b)
+1.  [Other customizations](#org5e8d8e8)
 
 Most of the settings should be in `config.el` in stars.
 
@@ -30,11 +30,14 @@ There is also `doom-blue` and a bunch of colors that you can use.
 These colors are all in `moon-color-book`. Check them out.
 
 
-<a id="orga4a0c2b"></a>
+<a id="org5e8d8e8"></a>
 
 # Other customizations
 
 There are some helpers for changing ans setting theme and font.
 
 Check them out in the [next page](https://github.com/casouri/lunarymacs/wiki/helper).
+
+[Previous page ( ﾟДﾟ)ﾉ](https://github.com/casouri/lunarymacs/wiki/getting-started)
+[Next page (￣▽￣)ノ](https://github.com/casouri/lunarymacs/wiki/helper)
 
