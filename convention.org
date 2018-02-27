@@ -2,7 +2,9 @@
 
 If you have a better convention, please tell me! :smile:
 
-1. Eliminate the use of plurals
+1. Eliminate the use of plurals. But if it is a name don't change it.
+For example in =moon-enable-org-bullets=, =org-bullets= is a name,
+so keep it as it is.
 2. Instead of using plural to represent a list,
    use =xxx-(a/p)list=
 3. I didn't use private variables and functions in /framework/.
