@@ -28,6 +28,9 @@ under different star dir. They will not conflict.
 
 ** Inside a star
    
+*Note*: You don't have to have =config.el= or =package.el= in your star.
+However, =Make= will print a warning (not error) if they are missing.
+
 *** package.el
 
 Similar to doom-emacs, you just use =package|= macro to declare packages
