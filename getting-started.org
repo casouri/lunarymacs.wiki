@@ -3,6 +3,16 @@
 The overall structure is very similar to doom-emacs, 
 since I basically modeled after hlisnner.
 
+
+* My thought about this config
+- Functionalities that are not nessessary -- in another word
+fancy addons like org-bullet and nyan-cat -- are turned off by default.
+So you confiure by enabling stuff instead of disabling stuff.
+- You can just use core as a framework and only use your own stars.
+The good news is that you can have two stars with the same name under different
+directory; and my gitignore file ignores any private star in star directory.
+So there is no need for forking and customizing.
+
 * Packages
 Stars are bassically modules in doom-emacs and layers in spacemacs.
 It contains your configurations.
@@ -13,6 +23,8 @@ Under them are the indivisual stars.
 ** About you private stars
 You can just put them under star dir.
 Git ignores any star that are not marked "!" in =.gitignore=
+Also (as mentioned above) you can have two stars with the same name
+under different star dir. They will not conflict.
 
 ** Inside a star
    
@@ -31,7 +43,7 @@ Example:
 *** config.el
     
 Here you define variables, and declare
-=use-package=, =post-config=, =after= and =pre-init=.
+=use-package|=, =post-config|=, =after-load|= and =pre-init|=.
 
 - =use-package|= :: use it as if you are using =use-package=
 - =pre-init|= :: expressions will be injected into corresponding packages
