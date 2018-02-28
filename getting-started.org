@@ -98,3 +98,7 @@ Report an issue.
 #+HTML:<div align=right>
 [[https://github.com/casouri/lunarymacs/wiki/customization][>>> Next page (￣▽￣)ノ >>>]]
 #+HTML:</div>
+
+| Previous page | [[https://github.com/casouri/lunarymacs/wiki/customization][>>> Next page (￣▽￣)ノ >>>]] |
+| :------------ | --------------------------: |
+|               |                             |
