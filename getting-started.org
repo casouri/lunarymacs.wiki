@@ -101,4 +101,3 @@ Report an issue.
 
 | Previous page | [[https://github.com/casouri/lunarymacs/wiki/customization][>>> Next page (￣▽￣)ノ >>>]] |
 | :------------ | --------------------------: |
-|               |                             |
