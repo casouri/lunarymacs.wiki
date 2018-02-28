@@ -9,18 +9,15 @@ since I basically modeled after hlisnner.
 fancy addons like org-bullet and nyan-cat -- are turned off by default.
 So you confiure by enabling stuff instead of disabling stuff.
 - You can just use core as a framework and only use your own stars.
-The good news is that you can have two stars with the same name under different
-directory; and my gitignore file ignores any private star in star directory.
-So there is no need for forking and customizing.
 
-* Packages
+* Stars
 Stars are bassically modules in doom-emacs and layers in spacemacs.
 It contains your configurations.
 Each sub-dir in =.emacs.d/star= is grouping dirs. 
 e.g. =star/completion=
 Under them are the indivisual stars.
 
-** About you private stars
+** Your private stars
 You can just put them under star dir.
 Git ignores any star that are not marked "!" in =.gitignore=
 Also (as mentioned above) you can have two stars with the same name
@@ -78,6 +75,7 @@ Example:
 *** autoload.el or autoload/xxx.el
 
 Here you define you autoload functions.
+I suggest autoloading all commands.
 
 ** After you made any change
 
