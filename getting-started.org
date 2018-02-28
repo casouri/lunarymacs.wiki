@@ -99,5 +99,5 @@ Report an issue.
 [[https://github.com/casouri/lunarymacs/wiki/customization][>>> Next page (￣▽￣)ノ >>>]]
 #+HTML:</div>
 
-| Previous page | [[https://github.com/casouri/lunarymacs/wiki/customization][>>> Next page (￣▽￣)ノ >>>]] |
-| :------------ | --------------------------: |
+# | Previous page | [[https://github.com/casouri/lunarymacs/wiki/customization][>>> Next page (￣▽￣)ノ >>>]] |
+# | :------------ | --------------------------: |
