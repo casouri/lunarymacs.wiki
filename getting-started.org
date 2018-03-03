@@ -53,6 +53,14 @@ run right after the library is loaded, that's before =:config=
 - =post-config|= :: expressions will be injected into corresponding packages
 =use-package :config= flag.
 
+
+*If you don't want to use these helpers:*
+You certainly can use normal =use-package=, and nothing will break.
+However, there will be some differences:
+1. =post-config|= and =pro-init|= will not work(no errors though), =after-load|= will, since
+it's nothing more than =with-eval-after-load=.
+2. =use-pacage= will be evaluated before any =use-package|=.
+
 Example:
 #+BEGIN_SRC lisp
 (use-package| evil
@@ -80,7 +88,7 @@ I suggest autoloading all commands.
 ** After you made any change
 
 #+BEGIN_SRC shell
-# to install package and reload autoload
+# to install package, reload autoload and remove unused packages.
 make 
 
 # all avaliable functions
@@ -88,6 +96,7 @@ make install
 make update
 make autoremove
 make autoload
+make update-moon # git pull
 #+END_SRC
 
 * If anything broke
