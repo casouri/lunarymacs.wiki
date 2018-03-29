@@ -23,6 +23,9 @@ Default value of =moon-toggle-theme-list= is
 '(spacemacs-dark spacemacs-light)
 #+END_SRC
 
+*** moon/load-theme
+Load a particular theme from =moon-theme-book=.
+
 *** moon/load-font 
 Prompt to let you select a font and load it.
 
