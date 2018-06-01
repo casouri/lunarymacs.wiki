@@ -1,0 +1,27 @@
+#+TITLE: Window and buffer's organization
+
+I often find windows and buffers create chaos when you got too many of them (for whatever reason).
+And this is my configurations to help myself to organize them.
+
+* Windows
+
+It is cool when you open two windows side by side and switch between them.
+But as soon as you got three, four windows in a laptop screen, it gets messy and hard to see anything.
+
+At such time, I use =SPC w d <number>= (=winum=) to delete windows without moving the point.
+
+For navigation I use =s-h/j/k/l= (=windmove=-) to move to window on left/bottom/top/right of current one.
+
+=SPC w w= can kill every other window except the selected one.
+
+Sometimes a popup buffer reused a window and effectively covered the buffer that was previouly there.
+If I wang the old buffer back, I kill the new one by =SPC w k <number>= (=winum=) and that leaves me with the old buffer.
+
+* Buffers
+
+Because I use evil, I bind =RET= in normal mode to =list-buffers=.
+And that binding has a nice side effect: =RET RET= performs last buffer.
+
+While hitting =RET RET= all the time, I need to work between three or even four buffers from time to time.
+When I need to switch between those buffers rapidly, listing buffers and using ivy to switch buffer is a bit too much typing.
+Instead, I use =nerdtab=, so I can just use =s-1/2/3/4= to switch between buffers.
