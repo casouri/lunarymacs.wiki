@@ -20,7 +20,7 @@ If I wang the old buffer back, I kill the new one by =SPC w k <number>= (=winum=
 * Buffers
 
 Because I use evil, I bind =RET= in normal mode to =list-buffers=.
-And that binding has a nice side effect: =RET RET= performs last buffer.
+That binding has a nice side effect: =RET RET= performs last buffer, one key two use!
 
 While hitting =RET RET= all the time, I need to work between three or even four buffers from time to time.
 When I need to switch between those buffers rapidly, listing buffers and using ivy to switch buffer is a bit too much typing.
