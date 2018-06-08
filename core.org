@@ -16,7 +16,7 @@ Then it initialize by:
 
 ** moon-finalize
 - run [[moon-initialize][moon-initialize]], [[moon-initialize-load-path][moon-initialize-load-path]] (doesn't do anything) 
-and [[moon-initialize-star][moon-initialize-star]]
+and [[moon-initialize-star][moon-load-star]]
 - run =moon-init-hook= and =moon-post-init-hook=
 - set =gc-con= back to normal
   
@@ -34,18 +34,18 @@ and some variable used by those functions.
 
 ** functions
 
-*** moon-initialize
-It literally just calls =package-initialize=. I told you this config is (too) simple.
-
 *** moon-initialize-load-path
 Because =package-initialize= took care of load-path of packages,
 this function just add =~/.emacs.d/.local= to load path for autoload file 
 extracted from star autoloads to work.
 
 *** moon-initialize-star
-This function loads all the stars, i.e. all the packages.
-It calls [[moon-load-autoload][moon-load-autoload]], [[moon-load-package][moon-load-package]], [[moon-load-config][moon-load-config]], and [[moon-grand-use-package-call][moon-grand-use-package-call]].
-then require =use-package=, finally call a function =moon-grand-use-package-call=.
+This function prepares all the stars, i.e. all the packages.
+It calls [[moon-load-autoload][moon-load-autoload]], [[moon-load-package][moon-load-package]] and  [[moon-load-config][moon-load-config]].
+
+*** moon-load-star
+This function calls =moon-initialize-star=.
+then require =use-package=, finally call =moon-grand-use-package-call=.
 The function got it name becaue all the =use-package= declared in =config.el= in stars
 are added to it and executed together when =moon-grand-use-package-call= is evaluated.
 
@@ -87,6 +87,7 @@ so they will be called in =use-package='s =:init= flag
 
 *** use-pacakge|
 It create a =(use-package blah blah :init pre-init-xxx :config post-config-xxx)=
+Also the "package" can ba a straight recipe.
 and add that to ==moon-grand-use-package-call=
 
 *** after-load|
@@ -98,11 +99,8 @@ before `post-config|' but after `pro-init'.
 
 ** commands
 
-*** moon/install-package
+*** moon/check-package
 install package in =moon-package-list=
-
-*** moon/update-package
-update all installed packages
 
 *** moon/generate-autoload-file
 extract all the autoload files from stars to =~/.emacs.d/.local/autoloads.el=

@@ -4,12 +4,6 @@ The overall structure is very similar to doom-emacs,
 since I basically modeled after hlisnner.
 
 
-* My thought about this config
-- Functionalities that are not nessessary -- in another word
-fancy addons like org-bullet and nyan-cat -- are turned off by default.
-So you confiure by enabling stuff instead of disabling stuff.
-- You can just use core as a framework and only use your own stars.
-
 * Stars
 Stars are bassically modules in doom-emacs and layers in spacemacs.
 It contains your configurations.
@@ -30,14 +24,24 @@ However, =Make= will print a warning (not error) if they are missing.
 
 *** package.el
 
-Similar to doom-emacs, you just use =package|= macro to declare packages
-so they will be installed.
+Similar to doom-emacs, you just use =package|= macro to declare packages.
+
+But you don't need to declare packages that are declared by =use-package|=.
+
+Lunarymacs can detect a package is used when you use =use-package|= to configure it,
+it can also detect straight.el recipe in =use-package|=.
 
 Example:
 #+BEGIN_SRC lisp
 (package| evil
           evil-surround
           evil-matchit)
+#+END_SRC
+
+You can also declare dependent stars of your star:
+
+#+BEGIN_SRC lisp
+(moon| key)
 #+END_SRC
 
 *** config.el
@@ -55,11 +59,13 @@ run right after the library is loaded, that's before =:config=
 
 
 *If you don't want to use these helpers:*
+
 You certainly can use normal =use-package=, and nothing will break.
 However, there will be some differences:
-1. =post-config|= and =pro-init|= will not work(no errors though), =after-load|= will, since
+1. =post-config|= and =pro-init|= will not work, =after-load|= will, since
 it's nothing more than =with-eval-after-load=.
-2. =use-pacage= will be evaluated before any =use-package|=.
+2. =use-pacage= will be evaluated before any =use-package|=. Actually, they will be evaluated
+right after init file, and before any lunarymacs init hooks.
 
 Example:
 #+BEGIN_SRC lisp
@@ -88,13 +94,11 @@ I suggest autoloading all commands.
 ** After you made any change
 
 #+BEGIN_SRC shell
-# to install package, reload autoload and remove unused packages.
+# to refresh package and reload autoload.
 make 
 
 # all avaliable functions
 make install
-make update
-make autoremove
 make autoload
 make update-moon # git pull
 #+END_SRC
