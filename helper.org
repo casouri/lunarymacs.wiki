@@ -18,13 +18,10 @@ to use them.
 ** Commands
 *** moon/switch-theme
 switch theme to the next one in =moon-toggle-theme-list=.
-Default value of =moon-toggle-theme-list= is 
-#+BEGIN_SRC lisp
-'(spacemacs-dark spacemacs-light)
-#+END_SRC
+Put your theme in it and you can switch between them with =SPC t t=.
 
 *** moon/load-theme
-Load a particular theme from =moon-theme-book=.
+Load a particular theme from =moon-theme-book= interactively.
 
 *** moon/load-font 
 Prompt to let you select a font and load it.
@@ -51,44 +48,15 @@ Set font. Accepts `font-spec' arguments.
 
 e.g. :family :weight :size etc.
 
-*** change-cursor-on-hook|
-
-Change cursor color to COLOR when HOOK is activated.
-
-COLOR is a function that returns a string that specify a color.
-This way to change change cursor color depend on current theme
-or something else
-
 *** add-hook-for-once|
 
 Add FUNC to HOOK. And remove FUNC from HOOK at first call of FUNC.
 Could be uedful for lazy loading.
 
-*** delay-load|
-
-Add FUNC to `after-change-major-mode-hook' 
-and remove FUNC from the hook at first call.
-
 *** load|
-Just load a file relative to current file's path.
+
+Just load a file relative to current file's path. Don't use this in =use-package|=.
    
-*** async-load|
-
-*only support Emacs 26*
-
-Make a new thread to require the package
-
-Expand to a expression like:
-
-#+BEGIN_SRC lisp
-(make-thread (lambda () (require 'PACKAGE)) NAME)
-#+END_SRC
-
-Use example:
-
-#+BEGIN_SRC lisp
-(use-package| PACKAGE :init (async-load| PACKAGE))
-#+END_SRC
 
 ** Functions
 
