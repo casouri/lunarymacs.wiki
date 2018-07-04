@@ -22,7 +22,7 @@ and [[moon-initialize-star][moon-load-star]]
   
 ** Important note
 1. All initilization of stars are done in [[moon-finalize][moon-finalize]],
-therefore, after =init.el= is loaded and after command-line
+that is, after =init.el= is loaded and after command-line
 are processed.
 2. everything in =moon-init-hook= and =moon-post-init= hook are
 run after stars are loaded.
