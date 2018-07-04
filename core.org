@@ -8,7 +8,7 @@ It just loads =core.el= and declare all the stars with =moon|= macro.
 First I sets a bunch of variables, like path and hooks.
 Then it initialize by:
 - load [[core-package.el][core-package]] for some functions and macros.
-- set =gc-cons-threshol= for faster starup.
+- set =gc-cons-threshold= for faster starup.
 - load other core files([[core-ui.el][core-ui]] [[core-edit][core-edit.el]]).
 - defun =moon-finalize= which contains all the init procedures.
 - add =moon-finalize= to =emacs-starup-hook= so all init will be started
