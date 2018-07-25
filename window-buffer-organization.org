@@ -14,14 +14,17 @@ For navigation I use =s-h/j/k/l= (=windmove=-) to move to window on left/bottom/
 
 =SPC w w= can kill every other window except the selected one.
 
-Sometimes a popup buffer reused a window and effectively covered the buffer that was previouly there.
-If I wang the old buffer back, I kill the new one by =SPC w k <number>= (=winum=) and that leaves me with the old buffer.
+Sometimes a popup buffer reused a window and covered the buffer that was previouly there.
+If I want the old buffer back, I kill the new one by =SPC w k <number>= (=winum=) and that leaves me with the old buffer.
 
 * Buffers
 
 Because I use evil, I bind =RET= in normal mode to =list-buffers=.
 That binding has a nice side effect: =RET RET= performs last buffer, one key two use!
 
-While hitting =RET RET= all the time, I need to work between three or even four buffers from time to time.
+If you use ivy, enable =ivy-use-virtual-buffers= can make =list-buffers= very useful.
+It makes =list-buffers= equal to =list-buffers= + =recentf=.
+
+I also need to work between three or even four buffers from time to time.
 When I need to switch between those buffers rapidly, listing buffers and using ivy to switch buffer is a bit too much typing.
 Instead, I use =nerdtab=, so I can just use =s-1/2/3/4= to switch between buffers.
