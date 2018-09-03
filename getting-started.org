@@ -21,39 +21,12 @@ under different star dir. They will not conflict.
 *Note*: You don't have to have =config.el= or =package.el= in your star.
 However, =Make= will print a warning (not error) if they are missing.
 
-*** package.el
-
-Similar to doom-emacs, you just use =package|= macro to declare packages.
-
-But you don't need to declare packages that are already declared by =use-package|=.
-
-=use-package|= does that for you; it also recognize quelpa recipes.
-
-Example:
-#+BEGIN_SRC lisp
-(package| evil
-          evil-surround
-          evil-matchit)
-#+END_SRC
-
-You can also declare dependent stars of your star:
-
-#+BEGIN_SRC lisp
-(moon| key)
-#+END_SRC
-
 *** config.el
     
 Here you define variables, and declare
 =use-package|=, =post-config|=, =after-load|= and =pre-init|=.
 
 - =use-package|= :: use it as if you are using =use-package=
-
-- =pre-init|= :: expressions will be injected into corresponding packages
-=use-package :init= flag.
-
-- =after-load|= :: a thin wrapper around =with-eval-after-load=, expressions will
-run right after the library is loaded, that's before =:config=
 
 - =post-config|= :: expressions will be injected into corresponding packages
 =use-package :config= flag.
@@ -80,12 +53,6 @@ Example:
 (post-config| some-package
  (evil-match-mode)
  (message "it works!"))
-
-(pre-init| some-package
- (message "some package initing"))
- 
-(after-load| ivy
- (something))
 #+END_SRC
     
 *** autoload.el or autoload/xxx.el

@@ -1,8 +1,7 @@
 #+TITLE: Helper functions, macros, and commands
 
 You have seen =moon|=, =use-package|=, 
-=package|=, =pre-init|=,
-=after-load|= and =post-config|= macro.
+=package|= and =post-config|= macro.
 
 Besides them, there are some other helpers that can aid you
 when configuring Emacs.
@@ -48,37 +47,10 @@ Set font. Accepts `font-spec' arguments.
 
 e.g. :family :weight :size etc.
 
-*** add-hook-for-once|
-
-Add FUNC to HOOK. And remove FUNC from HOOK at first call of FUNC.
-Could be uedful for lazy loading.
-
 *** load|
 
 Just load a file relative to current file's path. Don't use this in =use-package|=.
    
-
-** Functions
-
-*** change-by-theme
-
-Evaluate diffrent form based on what is the current theme.
-
-CONFIG-LIST is a list of (theme . form).
-
-For example, this snippet changes hlight-parenthesis color 
-base on current theme: green in spacemacs-dark 
-and red in spacemacs-light.
-#+BEGIN_SRC lisp
-  (change-by-theme 
-    '((spacemacs-dark . (progn 
-                         (setq hl-paren-colors '(\"green\")) 
-                         (hl-paren-color-update)))
-      (spacemacs-light . (progn 
-                         (setq hl-paren-colors '(\"red\")) 
-                         (hl-paren-color-update)))))
-#+END_SRC
-
 
 -----
 

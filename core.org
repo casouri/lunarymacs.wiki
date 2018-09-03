@@ -1,5 +1,9 @@
 #+TITLE: How does core init works
 
+#+BEGIN_QUOTE
+I need to work on this part of doc, It is outdated now.
+#+END_QUOTE
+
 * init.el
 It just loads =core.el= and declare all the stars with =moon|= macro.
 
