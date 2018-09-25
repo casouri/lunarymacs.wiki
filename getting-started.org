@@ -18,7 +18,7 @@ under different star dir. They will not conflict.
 
 ** Inside a star
    
-*Note*: You don't have to have =config.el= or =package.el= in your star.
+*Note*: You don't have to have =config.el= in your star.
 However, =Make= will print a warning (not error) if they are missing.
 
 *** config.el
@@ -43,7 +43,7 @@ right after init file, and before any lunarymacs init hooks.
 3. You need to declare the pacakge in =package|=.
 
 Example:
-#+BEGIN_SRC lisp
+#+BEGIN_SRC emacs-lisp
 (use-package| evil
  :config (evil-mode 1))
  
