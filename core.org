@@ -44,7 +44,7 @@ This snippet on the top loads =core-starup.el= on normal startup and
 
 * core-general.el
   
-** functions
+** Functions
 
 *** moon-set-load-path
 
@@ -91,9 +91,9 @@ so they will be called in =use-package='s =:config= flag
 
 *** use-pacakge|
 
-It create a =(use-package blah blah :init pre-init-xxx :config post-config-xxx)=
-Also the "package" can ba a straight recipe.
-and add that to ==moon-grand-use-package-call=
+It create a =(use-package blah blah :config post-config-xxx)=
+Also the "package" can be a [[https://github.com/casouri/lunarymacs/blob/master/core/cowboy.el][cowboy]] recipe.
+and add that to =moon-grand-use-package-call=
 
 
 ** commands
