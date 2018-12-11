@@ -11,7 +11,7 @@ For example, =(cowboy-install 'isolate)= installs package =isolate=. Cowboy know
   (olivetti . (:repo "rnkn/olivetti"))
   (ws-butler . (:repo "lewang/ws-butler"))
   (use-package . (:repo "jwiegley/use-package"))
-  (bind-key . (:pseudo t :dependenc (use-package)))
+  (bind-key . (:pseudo t))
   (general . (:repo "noctuid/general.el"))
   (which-key . (:repo "justbur/emacs-which-key"))
   (hydra . (:repo "abo-abo/hydra"))
