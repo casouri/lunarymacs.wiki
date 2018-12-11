@@ -1,6 +1,6 @@
 #+TITLE: Cowboy.el, the package manager of lunarymacs
 
-cowboy.el provides several package managing functions: =cowboy-install=, =cowboy-update=, =cowboy-delete=, =cowboy-reinstall=.
+cowboy.el provides several package management functions: =cowboy-install=, =cowboy-update=, =cowboy-delete=, =cowboy-reinstall=.
 
 For example, =(cowboy-install 'isolate)= installs package =isolate=. Cowboy knows how to install (and update) packages by =cowboy-recipe-alist=. Here is a snippet of its value:
 
