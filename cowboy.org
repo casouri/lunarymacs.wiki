@@ -1,0 +1,29 @@
+#+TITLE: Cowboy.el, the package manager of lunarymacs
+
+cowboy.el provides several package managing functions: =cowboy-install=, =cowboy-update=, =cowboy-delete=, =cowboy-reinstall=. For example, =(cowboy-install 'isolate)= installs package =isolate=. Cowboy knows how to install (and update) packages by =cowboy-recipe-alist=. Here is a snippet of its value:
+
+#+BEGIN_SRC emacs-lisp
+'((isolate . (:repo "casouri/isolate"))
+  (smex . (:repo "nonsequitur/smex"))
+  (aweshell . (:repo "manateelazycat/aweshell"))
+  (olivetti . (:repo "rnkn/olivetti"))
+  (ws-butler . (:repo "lewang/ws-butler"))
+  (use-package . (:repo "jwiegley/use-package"))
+  (bind-key . (:pseudo t :dependenc (use-package)))
+  (general . (:repo "noctuid/general.el"))
+  (which-key . (:repo "justbur/emacs-which-key"))
+  (hydra . (:repo "abo-abo/hydra"))
+  (rainbow-delimiters . (:repo "Fanael/rainbow-delimiters"))
+  (highlight-parentheses . (:repo "tsdh/highlight-parentheses.el"))
+  (minions . (:repo "tarsius/minions"))
+  (magit . (:repo "magit/magit" :dependency (with-editor magit-popup ghub async)))
+  (ghub . (:repo "magit/ghub" :dependency (graphql treepy)))
+  (treepy . (:repo "volrath/treepy.el"))
+  (graphql . (:repo "vermiculus/graphql.el"))
+  (async . (:repo "jwiegley/emacs-async"))
+  (magit-popup . (:repo "magit/magit-popup"))
+  (with-editor . (:repo "magit/with-editor"))
+  (moody . (:repo "tarsius/moody")))
+#+END_SRC
+
+Each element of the alist is a recipe. Each recipe is of form: ((package . properties)). =package= is a symbol, =property= is a plist. Available keywords are =:fetcher=, =:repo=, =:dependency=, =:pseudo=. =:fetcher= is a symbol representing the source, available options are ='github=, ='url=. If none specified, =:fetcher= defaults to ='github=. =:repo= is a string representing a repository from github, it should be like =user/repo=. =:dependency= is a list of other packages that the package depends on. =:pseudo= is for pseudo packages. For example, ivy, counsel and swiper are in one repo, then you only need one recipe. The other two can be configured as pseudo packages.
