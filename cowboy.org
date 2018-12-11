@@ -36,3 +36,9 @@ Each element of the alist is a recipe. Each recipe is of form: ((package . prope
 =:dependency= is a list of other packages that the package depends on.
 
 =:pseudo= is for pseudo packages. For example, ivy, counsel and swiper are in one repo, then you only need one recipe. The other two can be configured as pseudo packages.
+
+* Why roll my own package manager
+
+Others (package.el, straight.el, quelpa, el-get) hides too many implementation details. Understanding what's wrong when installing a package raises an error is hard. Cowboy.el is super simple and straight forward: it downloads the files into =cowboy-package-dir=, that's it.
+
+Of course, installing packages with a hundred dependencies becomes a pain, but that I can take.
