@@ -1,15 +1,11 @@
 #+TITLE: Home
+Welcome to the lunarymacs wiki!
 
-Welcome to the lunarymacs wiki! 
-
-Read through the *first three pages* and you are good to go.
+Read through the first four pages and you are good to go.
 
 - [[https://github.com/casouri/lunarymacs/wiki/getting-started][Getting started]]
-
 - [[https://github.com/casouri/lunarymacs/wiki/customization][Customization]]
-
 - [[https://github.com/casouri/lunarymacs/wiki/helper][Other helper functions, macros and commands]]
-
+- [[https://github.com/casouri/lunarymacs/wiki/cowboy][Cowboy, package manager]]
 - [[https://github.com/casouri/lunarymacs/wiki/core][Core explained]]
-
 - [[https://github.com/casouri/lunarymacs/wiki/convention][Some conventions]]

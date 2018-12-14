@@ -31,6 +31,7 @@ For example, =(cowboy-install 'isolate)= installs package =isolate=. Cowboy know
 Each element of the alist is a recipe. Each recipe is of form: ((package . properties)). =package= is a symbol, =property= is a plist. Available keywords are =:fetcher=, =:repo=, =:dependency=, =:pseudo=.
 
 =:fetcher= is a symbol representing the source, available options are ='github=, ='url=. If none specified, =:fetcher= defaults to ='github=.
+
 =:repo= is a string representing a repository from github, it should be like =user/repo=.
 
 =:dependency= is a list of other packages that the package depends on.
