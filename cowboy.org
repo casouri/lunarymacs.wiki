@@ -40,8 +40,13 @@ Each element of the alist is a recipe. Each recipe is of form: ((package . prope
 
 I put my recipes [[https://github.com/casouri/lunarymacs-stars/blob/master/basic/other/cowboy-recipe.el][here]], you can put it anywhere, as long as you load it during startup.
 
+* Other features
+cowboy.el shallow clones github repos by default. And when it updates, it just downloads the latest version and replaces the old one. For packages that you are developing with (not shallow), cowboy doesn’t delete the old file and tries to fetch from upstream.
+
+In the future I might add a backup and rollback feature to update, so I can easily rollback to previous version when the new package breaks something.
+
 * Why roll my own package manager
 
-Others (package.el, straight.el, quelpa, el-get) hides too many implementation details. Understanding what's wrong when installing a package raises an error is hard. Cowboy.el is super simple and straight forward: it downloads the files into =cowboy-package-dir=, that's it.
+Others (package.el, straight.el, quelpa, el-get) hides too many implementation details. Understanding what's wrong when installing a package raises an error is hard. Cowboy.el is super simple and straight forward: it downloads the files into =cowboy-package-dir=, that's it. Autoload and load path are handled by lunarymacs and I don’t bother to touch it.
 
 Of course, installing packages with a hundred dependencies becomes a pain, but that I can take.
